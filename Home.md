@@ -19,7 +19,7 @@ Fig 1
 
 ![Top 10 Favorite Actors](https://github.com/leksdap/movie_data/blob/main/Favourite%20Actor_.png)
 
-Fig 2: This visualization shows the top 10 actors of the decade. The result is based revenue generated and movie ratings. 
+Fig 2: This visualization shows the top 10 actors of the decade. The result is based on revenue generated and movie ratings. 
 
 ![Director rating](https://github.com/leksdap/movie_data/blob/main/Number%20of%20Records%20Per%20Director.png)
 Fig 3: This shows the trend in the number of votes for each director over time. 
